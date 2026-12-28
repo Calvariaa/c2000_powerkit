@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "project_id": "C2000_PowerKit_Board2",
+  "baseline_id": "UNSET",
+  "topics": {
+    "purpose": {
+      "state": "unknown",
+      "value": "",
+      "source": null
+    },
+    "carrier": {
+      "state": "unknown",
+      "value": "",
+      "source": null
+    },
+    "board_size": {
+      "state": "unknown",
+      "value": "",
+      "source": null
+    },
+    "power": {
+      "state": "unknown",
+      "value": "",
+      "source": null
+    },
+    "controls_connectors": {
+      "state": "unknown",
+      "value": "",
+      "source": null
+    },
+    "assembly": {
+      "state": "unknown",
+      "value": "",
+      "source": null
+    }
+  },
+  "proposal": null,
+  "decision": null
+}

@@ -1,0 +1,306 @@
+{
+  "name": "c2000_powerkit",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-25 20:16:03",
+  "updated_at": "2026-12-25 20:16:03",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "5d5e82c23e383c27",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "594d0612c728536d": {
+        "uuid": "594d0612c728536d",
+        "title": "Board1",
+        "zIndex": 1
+      },
+      "cd0d03e7750824cc": {
+        "uuid": "cd0d03e7750824cc",
+        "title": "Board2",
+        "zIndex": 2
+      },
+      "0dcccc680d79be9c": {
+        "uuid": "0dcccc680d79be9c",
+        "title": "Board3",
+        "zIndex": 2
+      },
+      "dcd652e445b4e79c": {
+        "uuid": "dcd652e445b4e79c",
+        "title": "board_xds110_conn",
+        "zIndex": 3
+      }
+    },
+    "schematics": {
+      "0f2e233ba5f5fc4c": {
+        "uuid": "0f2e233ba5f5fc4c",
+        "name": "Schematic1",
+        "board": "594d0612c728536d",
+        "source": "",
+        "version": "1798210308702",
+        "updateTime": 1798210308702
+      },
+      "cf4303da147414fe": {
+        "uuid": "cf4303da147414fe",
+        "name": "Schematic2",
+        "board": "cd0d03e7750824cc",
+        "source": "",
+        "version": "1798212769859",
+        "updateTime": 1798212769859
+      },
+      "90c8a4f40af5bee6": {
+        "uuid": "90c8a4f40af5bee6",
+        "name": "Schematic2_1",
+        "board": "0dcccc680d79be9c",
+        "source": "",
+        "version": "1798284115072",
+        "updateTime": 1798284115072
+      },
+      "e1ac49e55b11b2d0": {
+        "uuid": "e1ac49e55b11b2d0",
+        "name": "Schematic4",
+        "board": "dcd652e445b4e79c",
+        "source": "",
+        "version": "1798282135867",
+        "updateTime": 1798282135867
+      }
+    },
+    "sheets": {
+      "d577140dfa41646c": {
+        "uuid": "d577140dfa41646c",
+        "title": "P1_Power",
+        "schematic_uuid": "0f2e233ba5f5fc4c",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798207944144",
+        "updateTime": 1798207944144
+      },
+      "06d4e7d7a2714f6b": {
+        "uuid": "06d4e7d7a2714f6b",
+        "title": "P2_MCU_HMI",
+        "schematic_uuid": "0f2e233ba5f5fc4c",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798210308702",
+        "updateTime": 1798210308702
+      },
+      "ab98dfcc34c4e2bc": {
+        "uuid": "ab98dfcc34c4e2bc",
+        "title": "P1_USB_AuxPower",
+        "schematic_uuid": "cf4303da147414fe",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798212769859",
+        "updateTime": 1798212769859
+      },
+      "f7c969fbaf6efcdb": {
+        "uuid": "f7c969fbaf6efcdb",
+        "title": "P2_PowerStage",
+        "schematic_uuid": "cf4303da147414fe",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798212621711",
+        "updateTime": 1798212621711
+      },
+      "a8c4d6139b3cd9e6": {
+        "uuid": "a8c4d6139b3cd9e6",
+        "title": "P3_Sensing",
+        "schematic_uuid": "cf4303da147414fe",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798211100465",
+        "updateTime": 1798211100465
+      },
+      "441e595b654846b8": {
+        "uuid": "441e595b654846b8",
+        "title": "P4_MCU_Core",
+        "schematic_uuid": "cf4303da147414fe",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798211101172",
+        "updateTime": 1798211101172
+      },
+      "8a68aae03155a30b": {
+        "uuid": "8a68aae03155a30b",
+        "title": "P5_HMI_UART",
+        "schematic_uuid": "cf4303da147414fe",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798211102676",
+        "updateTime": 1798211102676
+      },
+      "b2548a1bcc42af65": {
+        "uuid": "b2548a1bcc42af65",
+        "title": "P1_USB_AuxPower",
+        "schematic_uuid": "90c8a4f40af5bee6",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798284115072",
+        "updateTime": 1798284115072
+      },
+      "8fe5cbbb6f5173ff": {
+        "uuid": "8fe5cbbb6f5173ff",
+        "title": "P2_PowerStage",
+        "schematic_uuid": "90c8a4f40af5bee6",
+        "zIndex": 2,
+        "source": "",
+        "version": "1798254499357",
+        "updateTime": 1798254499357
+      },
+      "60d2b79bf16fe198": {
+        "uuid": "60d2b79bf16fe198",
+        "title": "P3_Sensing",
+        "schematic_uuid": "90c8a4f40af5bee6",
+        "zIndex": 3,
+        "source": "",
+        "version": "1798252571968",
+        "updateTime": 1798252571968
+      },
+      "43324c74ae25ac06": {
+        "uuid": "43324c74ae25ac06",
+        "title": "P4_MCU_Core",
+        "schematic_uuid": "90c8a4f40af5bee6",
+        "zIndex": 4,
+        "source": "",
+        "version": "1798268255763",
+        "updateTime": 1798268255763
+      },
+      "608423ef1e523f75": {
+        "uuid": "608423ef1e523f75",
+        "title": "P5_HMI_UART",
+        "schematic_uuid": "90c8a4f40af5bee6",
+        "zIndex": 5,
+        "source": "",
+        "version": "1798280570922",
+        "updateTime": 1798280570922
+      },
+      "6608fdc4738269aa": {
+        "uuid": "6608fdc4738269aa",
+        "title": "P6",
+        "schematic_uuid": "90c8a4f40af5bee6",
+        "zIndex": 6,
+        "source": "",
+        "version": "1798266220962",
+        "updateTime": 1798266220962
+      },
+      "cdfb6738f34d6270": {
+        "uuid": "cdfb6738f34d6270",
+        "title": "P1",
+        "schematic_uuid": "e1ac49e55b11b2d0",
+        "zIndex": 1,
+        "source": "",
+        "version": "1798282135867",
+        "updateTime": 1798282135867
+      }
+    },
+    "pcbs": {
+      "ad7b0cd53346a60c": {
+        "uuid": "ad7b0cd53346a60c",
+        "title": "PCB1",
+        "board": "594d0612c728536d",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798209415576",
+        "updateTime": 1798209415576
+      },
+      "514aabd8eb359623": {
+        "uuid": "514aabd8eb359623",
+        "title": "PCB2",
+        "board": "cd0d03e7750824cc",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798280875592",
+        "updateTime": 1798280875592
+      },
+      "6a9d06dd28c94bb6": {
+        "uuid": "6a9d06dd28c94bb6",
+        "title": "PCB3",
+        "board": "0dcccc680d79be9c",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798355345916",
+        "updateTime": 1798355345916
+      },
+      "a1521203a76185c6": {
+        "uuid": "a1521203a76185c6",
+        "title": "PCB3_1",
+        "board": "",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798254559453",
+        "updateTime": 1798254564232
+      },
+      "c26eff02bdfbaeff": {
+        "uuid": "c26eff02bdfbaeff",
+        "title": "PCB3_2",
+        "board": "",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798260073379",
+        "updateTime": 1798260147969
+      },
+      "7d287c9cba3e3c9f": {
+        "uuid": "7d287c9cba3e3c9f",
+        "title": "PCB3_3",
+        "board": "",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798263341292",
+        "updateTime": 1798263352210
+      },
+      "2305212d8d19e486": {
+        "uuid": "2305212d8d19e486",
+        "title": "PCB7",
+        "board": "dcd652e445b4e79c",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1798284072121",
+        "updateTime": 1798284072121
+      }
+    },
+    "panels": {
+      "b6a96a6f3487b786": {
+        "uuid": "b6a96a6f3487b786",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "0819f05c4eef4c71ace90d822a990e87"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "5d5e82c23e383c27",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}
